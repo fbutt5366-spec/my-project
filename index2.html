@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    #box {
+      width: 100px;
+      height: 100px;
+      background-color: red;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>JavaScript Animation Example</h2>
+  <button onclick="moveBox()">Click to Animate</button>
+  <div id="box"></div>
+
+  <script>
+    function moveBox() {
+      let box = document.getElementById("box");
+      let position = 0;
+
+      let animation = setInterval(() => {
+        if (position >= 400) {
+          clearInterval(animation); // Stop when reaches 300px
+        } else {
+          position++;
+          box.style.left = position + "px";
+        }
+      }, 5);
+    }
+  </script>
+
+</body>
+</html>

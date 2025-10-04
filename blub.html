@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript practice</title>
+  </head>
+  <style>
+    body {
+      background-color: blueviolet;
+    }
+    .one {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: sans-serif;
+    }
+    input {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+    }
+    .two {
+      display: flex;
+      justify-content: center;
+    }
+    p {
+      display: flex;
+      justify-content: center;
+      font-size: 33px;
+    }
+    button {
+      font-size: 24px;
+      font-family: sans-serif;
+    }
+  </style>
+  <body>
+    <h1 class="one">Result Marks</h1>
+    <div class="two">
+      <input type="number" id="marketinput" placeholder="Search" />
+      <button onclick="checkGrade()">click me</button>
+    </div>
+    <p id="result"></p>
+    <script>
+      function checkGrade() {
+        let marks = document.getElementById("marketinput").value;
+        let result = "";
+
+        if (marks >= 80) {
+          result = "Grade A 🏆";
+        } else if (marks >= 60) {
+          result = "Grade B 👍";
+        } else if (marks >= 40) {
+          result = "Grade C 🙂";
+        } else {
+          result = "Fail 😔";
+        }
+
+        document.getElementById("result").innerText = result;
+      }
+    </script>
+  </body>
+</html>

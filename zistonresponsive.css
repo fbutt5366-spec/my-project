@@ -1,0 +1,134 @@
+.one {
+  flex-wrap: wrap;
+}
+.data {
+  padding-top: 12px;
+}
+.data3 {
+  display: none;
+}
+.data2 ul li a {
+  display: none;
+}
+.row {
+  margin: auto;
+}
+.row2 {
+  margin: auto;
+}
+/* main */
+.three {
+  padding-top: 190px;
+}
+.big h1 {
+  font-size: 36px;
+  margin: 0;
+}
+.big h5 {
+  /* width: 23%; */
+  font-size: 39px;
+}
+.big {
+  text-align: center;
+  padding: 0;
+  margin: auto;
+  width: 90%;
+}
+input {
+  margin-left: -1px;
+  padding: 19px 94px;
+  font-size: 12px;
+  text-align: justify;
+  border-radius: 4px;
+}
+.input1 button {
+  padding: 12px 148px 11px;
+  border-radius: 4px;
+}
+.input1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.extention {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.pics {
+  width: 95%;
+  text-align: center;
+}
+.pics2 {
+  width: 95%;
+  text-align: center;
+}
+.head1 h2 {
+  font-size: 43px;
+}
+.end {
+  flex-direction: column;
+  margin: 0px 42px;
+}
+.end1 {
+  width: 315px;
+}
+.end1 p{
+  width: 302px;
+}
+.end2 {
+  width: 114px;
+}
+.end4 {
+  width: 290px;
+}
+.end4 p {
+  width: 231px;
+  padding: 12px;
+}
+.copyright {
+  flex-direction: column;
+  text-align: center;
+}
+.five {
+}
+.box {
+  width: 100%;
+  flex-direction: column;
+  display: flex;
+
+  align-content: space-between;
+  align-items: stretch;
+}
+.text {
+  width: 90%;
+  margin-top: -100px;
+  padding-left: 6px;
+  text-align: center;
+}
+.text h5 {
+  width: 142px;
+  font-size: 25px;
+}
+.text h3 {
+  width: 368px;
+  font-size: 28px;
+}
+.image img {
+  width: 343px;
+  padding: 18px 0px;
+}
+.button {
+  width: 70%;
+}
+.button button {
+  margin-top: 78px;
+  font-size: 23px;
+}
+.image {
+  width: 98%;
+  text-align: center;
+}
+.six {
+  display: none;
+}

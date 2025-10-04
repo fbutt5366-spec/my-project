@@ -1,0 +1,368 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sail&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sacramento&family=Sail&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+/* section 1 */
+.one {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  font-family: "Barlow", sans-serif;
+  color: #959ca7;
+  width: 100%;
+}
+.row ul {
+  display: flex;
+}
+
+.row ul li {
+  list-style: none;
+  padding: 7px;
+  font-family: "Barlow", sans-serif;
+}
+.row ul li:hover {
+  color: #fc3c3c;
+}
+.row2 ul li:hover {
+  color: #fc3c3c;
+}
+.row2 ul {
+  display: flex;
+}
+.row2 ul li {
+  list-style: none;
+  padding: 7px;
+  font-family: "Barlow", sans-serif;
+}
+/* section 2 */
+.two {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-evenly;
+  width: 100%;
+  position: sticky;
+}
+.data2 ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.data2 ul li {
+  list-style: none;
+  /* padding: 7px; */
+  padding: 12px;
+}
+.data2 ul li a {
+  text-decoration: none;
+  color: white;
+  font-family: "Barlow", sans-serif;
+}
+.data2 ul li a:hover {
+  color: #fc3c3c;
+}
+.data3 button i {
+  font-size: 12px;
+}
+.data3 button {
+  padding: 12px 40px 11px 38px;
+  background-color: #fc3c3c;
+  border: none;
+  font-size: 12px;
+  font-family: "Barlow", sans-serif;
+  color: white;
+}
+.data3 button:hover{
+  background-color: #ffff;
+  color: #161c26;
+}
+.data3 i {
+  color: white;
+  font-size: 22px;
+  padding-right: 9px;
+}
+.\002 {
+  color: white;
+}
+/* main */
+.three {
+  background-image: url("https://demothemesflat.co/zistonkit/wp-content/uploads/2023/03/banner-01.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-top: -99px;
+  width: 100%;
+}
+.big {
+  text-align: center;
+  padding: 191px;
+}
+.big h5 {
+  font-family: "Sacramento", cursive;
+  color: #fc3c3c;
+  font-size: 80px;
+  font-weight: 400;
+}
+.big h1 {
+  font-family: "Barlow", sans-serif;
+  color: white;
+  font-size: 80px;
+  font-weight: 800;
+  margin-top: -33px;
+}
+.big p {
+  color: #959ca7;
+  font-family: "Barlow", sans-serif;
+  padding-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.big h3 {
+  color: white;
+  font-family: "Sacramento", cursive;
+  font-size: 46px;
+  font-weight: 400;
+  padding-top: 70px;
+}
+input {
+  margin-left: -11px;
+  padding: 12px 40px 11px 38px;
+}
+.input1 button {
+  padding: 12px 40px 11px 38px;
+  background-color: #fc3c3c;
+  border: none;
+  font-size: 12px;
+  font-family: "Barlow", sans-serif;
+  color: white;
+}
+
+/* section 4 */
+.head1 {
+  text-align: center;
+}
+.head1 h6 {
+  font-size: 14px;
+  font-weight: 700;
+  font-family: "Barlow", sans-serif;
+  color: #fc3c3c;
+  text-transform: uppercase;
+  padding-top: 12px;
+}
+.head1 h2 {
+  font-weight: 800;
+  font-size: 50px;
+  font-family: "Barlow", sans-serif;
+}
+.head1 p {
+  font-size: 18px;
+  font-weight: 500;
+  font-family: "Barlow", sans-serif;
+  color: #959ca7;
+}
+.extention {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 49px 0;
+}
+.pik1 {
+  width: 92%;
+}
+
+.pik2 {
+  width: 92%;
+}
+.pics {
+  width: 22%;
+}
+.pics2 {
+  width: 22%;
+}
+.five {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.box {
+  width: 76%;
+  background-color: #fc3c3c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.image {
+  width: 11%;
+}
+.image img {
+  width: 227px;
+  padding-top: 10px;
+  padding-bottom: 5px;
+}
+.text {
+  width: 20%;
+}
+.text h5 {
+  font-size: 34px;
+  font-weight: 400;
+  font-family: "Sacramento", cursive;
+  color: #ffff;
+}
+.text h3 {
+  font-size: 45px;
+  font-weight: 800;
+  width: 480px;
+  color: #ffff;
+  font-family: "Barlow", sans-serif;
+}
+.button {
+  width: 23%;
+}
+.button button {
+  font-size: 12px;
+  font-weight: 500;
+  background-color: #161c26;
+  color: #ffff;
+  font-family: "Barlow", sans-serif;
+  padding: 10px 10px 10px 10px;
+  border: none;
+  margin: 51px;
+  margin-top: 108px;
+}
+.six {
+  width: 100%;
+}
+.logoo {
+  width: 98%;
+  display: flex;
+  padding: 41px 0;
+  justify-content: center;
+}
+.logoo img {
+}
+/* footer */
+footer {
+  background-color: black;
+}
+.end {
+  display: flex;
+  /* align-items: center; */
+  /* justify-content: center; */
+  justify-content: space-evenly;
+  width: 83%;
+  color: #959ca7;
+  background-color: black;
+  padding-top: 45px;
+  margin: auto;
+  padding-bottom: 45px;
+}
+.end a {
+  text-decoration: none;
+  color: #959ca7;
+  padding: 8px;
+  font-size: 13px;
+  font-family: "Barlow", sans-serif;
+}
+.end a:hover{
+  color: #ffff;
+}
+.dics h3 {
+  color: #959ca7;
+  padding: 8px;
+  font-size: 17px;
+  font-family: "Barlow", sans-serif;
+}
+.dics h3 a {
+  color: white;
+  padding-top: 0px;
+}
+.end1 {
+  width: 25%;
+}
+.end2 {
+  display: flex;
+  flex-direction: column;
+  width: 14%;
+}
+.end3 {
+  display: flex;
+  flex-direction: column;
+  width: 14%;
+}
+.end4 {
+  display: flex;
+  flex-direction: column;
+  width: 25%;
+}
+.end4 p {
+  padding: 12px;
+}
+.end4 input {
+  padding: 17px 30px 18px 30px;
+  margin: 0px 0px 0px 0px;
+  border-radius: 5px;
+}
+.end4 button {
+  padding: 17px 30px 18px 30px;
+  margin: 0px 0px 0px 0px;
+  border-radius: 5px;
+  background-color: #fc3c3c;
+  color: white;
+  font-size: 14px;
+  font-family: "Barlow", sans-serif;
+  border: none;
+}
+.end4 button a {
+  color: white;
+  font-family: "Barlow", sans-serif;
+  font-size: 14px;
+}
+.end4 button:hover {
+  background-color: transparent;
+}
+.dics {
+  display: flex;
+  align-content: flex-end;
+  align-items: baseline;
+  padding-top: 12px;
+}
+.end1 h3 {
+  display: flex;
+  flex-direction: column;
+}
+.end1 p {
+  padding: 12px;
+}
+.end h4 {
+  color: white;
+}
+
+.copyright {
+  display: flex;
+  width: 77%;
+  justify-content: space-between;
+  align-items: center;
+  color: #959ca7;
+  margin: auto;
+}
+.info {
+  color: #959ca7;
+  width: 244px;
+  padding: 35px 0;
+}
+.info2 {
+  color: white;
+  display: flex;
+  padding: 12px;
+}
+.info2 i {
+  padding: 5px;
+  font-size: 32px;
+}
+.info2 i:hover {
+  color: #fc3c3c;
+}

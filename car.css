@@ -1,0 +1,1118 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sail&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+/* header section one */
+.navbar1 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.heading1 {
+  padding-left: 9px;
+  color: #061e4c;
+  font-size: 30px;
+  width: 30%;
+  font-weight: 900;
+  font-family: "Open Sans", sans-serif;
+}
+.content1 {
+  display: flex;
+}
+.image1 {
+  display: flex;
+  align-items: center;
+}
+.time p {
+  width: 90%;
+  font-size: 14px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  padding: 16px 0;
+}
+.image2 {
+  display: flex;
+  align-items: center;
+}
+.image2 p {
+  width: 90%;
+  font-size: 14px;
+  color: black;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  padding: 16px 0;
+}
+.icon1 {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-around;
+}
+.icon1 i {
+  font-size: 33px;
+  cursor: pointer;
+}
+.fb {
+  color: #1a73e8;
+}
+.tw {
+  color: #1da1f2;
+}
+.yt {
+  color: #cd201f;
+}
+.icon1 div {
+  padding: 10px;
+  /* font-size: 13px; */
+}
+.image1 i {
+  padding: 12px;
+  font-size: 22px;
+  color: #ff9600;
+}
+.image2 i {
+  padding: 12px;
+  font-size: 22px;
+  color: #ff9600;
+}
+/* header section two */
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.item1 {
+  width: 16%;
+  text-align: right;
+}
+.item1 button {
+  padding: 10px;
+  font-size: 12px;
+  font-family: "Open Sans", sans-serif;
+  background-color: #ff9600;
+  color: white;
+  border: none;
+  font-weight: 700;
+  line-height: 1;
+}
+.item a{
+  color: #000000;
+}
+.item a:hover{
+  color: #1a73e8;
+}
+.item3 a {
+  color: #1a73e8;
+}
+.container ul {
+  display: flex;
+  list-style: none;
+  width: 72%;
+  justify-content: flex-end;
+}
+.container ul li {
+  padding: 22px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+}
+.container ul li a {
+  text-decoration: none;
+  /* color: black; */
+}
+/* main */
+.three {
+  width: 100%;
+  background-image: url("https://puzzlerbox.com/templatekits-free/car-repair/wp-content/uploads/sites/6/2021/04/workers-checking-car-in-service-34CN7QD.jpg");
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.bgc {
+  background-color: transparent;
+  background-image: linear-gradient(
+    220deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(48, 62, 147, 0.9) 65%
+  );
+  opacity: 0.8;
+  transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+.picture1 {
+  padding: 173px 82px;
+}
+
+.paragraph button {
+  font-family: "Open Sans", Sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.3px;
+  fill: #ffffff;
+  color: #ffffff;
+  background-color: #ff9600;
+  padding: 20px 20px 20px 20px;
+  border: none;
+  cursor: pointer;
+}
+.paragraph p {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.8em;
+  font-family: "Open Sans", Sans-serif;
+  width: 30%;
+}
+
+.four {
+  display: flex;
+  width: 100%;
+  padding: 80px 0;
+  justify-content: center;
+  align-items: center;
+}
+.four h3 {
+  margin-bottom: 20px;
+  color: #272727;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+.four h3 a {
+  text-decoration: none;
+  color: black;
+  font-size: 32px;
+}
+.four h3 a:hover {
+  text-decoration: underline;
+  color: #1a73e8;
+}
+.four a {
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 16px;
+  font-family: "Open Sans", Sans-serif;
+  font-weight: bold;
+}
+.four a:hover{
+  text-decoration: underline;
+}
+.four p {
+  color: #272727;
+  font-size: 16px;
+  line-height: 1.8em;
+  width: 87%;
+  font-family: "Open Sans", Sans-serif;
+}
+.container1 {
+  display: flex;
+  align-items: flex-start;
+  align-content: center;
+  flex-direction: column;
+}
+.container1 h3 {
+  color: #000000;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 35px;
+  font-weight: 900;
+  width: 47%;
+  line-height: 1;
+  padding: 28px;
+}
+.container1 button {
+  font-family: "Open Sans", Sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.3px;
+  fill: #ffffff;
+  color: #ffffff;
+  background-color: #ff9600;
+  padding: 20px 20px 20px 20px;
+  border: none;
+  border-radius: 5px;
+  margin: 28px;
+}
+.container1 a {
+  text-decoration: none;
+  color: white;
+}
+.container1 p {
+  width: 50%;
+  padding-left: 32px;
+  /* padding: 28px; */
+  color: #272727;
+  font-size: 16px;
+  line-height: 1.8em;
+  font-family: "Open Sans", Sans-serif;
+}
+.five {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.parent {
+  width: 43%;
+  background-image: url("https://puzzlerbox.com/templatekits-free/car-repair/wp-content/uploads/sites/6/2021/04/repairing-automobile-5UG8KDY.jpg");
+  background-position: 188px 0px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* border-style: solid; */
+}
+.para1 {
+  background-color: transparent;
+  background-image: linear-gradient(
+    290deg,
+    rgba(64, 84, 178, 0.35) 45%,
+    #ffffff 0%
+  );
+  opacity: 1;
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: #cccccc;
+  border-color: #cccccc;
+  /* transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s; */
+  /* transform: rotateZ(45deg); */
+  /* width: 40%; */
+  /* height: 229px; */
+  height: 360px;
+}
+.para1:hover {
+  /* background-color: transparent; */
+  background-image: linear-gradient(
+    290deg,
+    rgba(64, 84, 83, -1.65) 50%,
+    #ffffff 0%
+  );
+  opacity: 1;
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: #cccccc;
+  border-color: #cccccc;
+  /* transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s; */
+  /* transform: rotateZ(45deg); */
+  /* width: 40%; */
+  /* height: 229px; */
+  height: 360px;
+}
+.parent1 {
+  background-image: url("https://puzzlerbox.com/templatekits-free/car-repair/wp-content/uploads/sites/6/2021/04/quick-help-from-the-internet-5ZKU2QF.jpg");
+  background-position: 94px 0px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 45%;
+}
+.para2 {
+  /* background-image: url("https://puzzlerbox.com/templatekits-free/car-repair/wp-content/uploads/sites/6/2021/04/quick-help-from-the-internet-5ZKU2QF.jpg");
+  background-position: 94px 0px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-style: solid;
+  border-width: 1px 1px 1px 1px; */
+  background-color: transparent;
+  background-image: linear-gradient(
+    290deg,
+    rgba(64, 84, 178, 0.35) 45%,
+    #ffffff 0%
+  );
+  opacity: 1;
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: #cccccc;
+  border-color: #cccccc;
+  /* transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s; */
+  /* width: 40%; */
+  height: 360px;
+}
+.para2:hover{
+  background-color: transparent;
+  background-image: linear-gradient(
+    290deg,
+    rgba(64, 84, 178, -1.65) 50%,
+    #ffffff 0%
+  );
+  opacity: 1;
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: #cccccc;
+}
+.data1 {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  border-right: 2px solid lightgray;
+}
+.picture {
+  width: 50%;
+  padding: 20px;
+}
+.data1 img {
+  width: 88%;
+}
+.heading h1 {
+  color: #ffffff;
+  font-size: 65px;
+  font-weight: 900;
+  line-height: 1.2em;
+  font-family: "Open Sans", sans-serif;
+  width: 46%;
+}
+
+.data2 {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  border-right: 2px solid lightgray;
+}
+.data2 img {
+  width: 88%;
+}
+.data3 {
+  width: 30%;
+  display: flex;
+  align-items: center;
+}
+.data3 img {
+  width: 88%;
+}
+.six {
+  padding: 59px 0 0;
+}
+.head1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 88%;
+  margin: auto;
+  padding: 10px;
+}
+.head1 h6 {
+  color: #ff9600;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+.head1 h2 {
+  color: #000000;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 55px;
+  font-weight: 900;
+  width: 70%;
+  text-align: center;
+}
+.head1 p {
+  color: rgba(2, 1, 1, 0.66);
+  font-family: "Open Sans", Sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.8em;
+  width: 40%;
+  text-align: center;
+  padding: 1% 25% 0% 25%;
+}
+.seven {
+  display: flex;
+  width: 91%;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: auto;
+  padding-top: 59px;
+}
+.seven h4 {
+  font-size: 18px;
+  font-weight: 800;
+  font-family: "Open Sans", Sans-serif;
+}
+.seven h4:hover {
+  text-decoration: underline;
+}
+.seven h4 a {
+  text-decoration: none;
+  color: #000000;
+}
+.seven a {
+  font-size: 18px;
+  line-height: 1;
+  font-family: "Open Sans", Sans-serif;
+  color: #4054b2;
+  text-decoration: none;
+}
+.seven a:hover{
+  text-decoration: underline;
+}
+.seven p {
+  color: #272727;
+  font-size: 16px;
+  line-height: 1.8em;
+  font-family: "Open Sans", Sans-serif;
+  padding: 30px 0;
+}
+.box1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+  background-color: white;
+}
+.box1:hover {
+  border-color: #061e4c;
+}
+.box2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+  background-color: white;
+}
+.box2:hover {
+  border-color: #061e4c;
+}
+.box3 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+  background-color: white;
+}
+.box3:hover {
+  border-color: #061e4c;
+}
+.box3 h4 {
+  width: 267px;
+}
+.box4 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+  background-color: white;
+}
+.box4:hover {
+  border-color: #061e4c;
+}
+.box5 h4 {
+  width: 260px;
+}
+.box5 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+  background-color: white;
+}
+.box5:hover {
+  border-color: #061e4c;
+}
+.box6 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+  background-color: white;
+}
+.box6:hover {
+  border-color: #061e4c;
+}
+.eight {
+  background-color: #061e4c;
+  margin-top: -478px;
+}
+.head2 {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 900;
+  text-align: center;
+  font-family: "Open Sans", Sans-serif;
+  padding-top: 530px;
+}
+.column {
+  display: flex;
+  width: 88%;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: auto;
+  padding-bottom: 84px;
+}
+.eight h4 a {
+  text-decoration: none;
+  color: #ffff;
+}
+.eight h4 a:hover {
+  text-decoration: underline;
+}
+
+.eight a {
+  font-size: 18px;
+  line-height: 1;
+  font-family: "Open Sans", Sans-serif;
+  color: #ffff;
+  text-decoration: none;
+}
+.eight a:hover{
+  text-decoration: underline;
+}
+.eight p {
+  color: #ffff;
+  font-size: 16px;
+  line-height: 1.8em;
+  font-family: "Open Sans", Sans-serif;
+  padding: 30px 0;
+}
+.box7 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+}
+.box7:hover {
+  background-color: #cacdd169;
+}
+
+.box8 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+}
+.box8:hover {
+  background-color:#cacdd169;
+}
+.box9 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+}
+.box9:hover {
+  background-color: #cacdd169;
+}
+.box10 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+}
+.box10:hover {
+  background-color: #cacdd169;
+}
+.box11 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+}
+.box11:hover {
+  background-color: #cacdd169;
+}
+.box12 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* border: 2px solid black; */
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: rgba(6, 30, 76, 0.27058823529411763);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  width: 27%;
+  padding: 30px;
+}
+.box12:hover {
+  background-color: #cacdd169;
+}
+.nine {
+  padding: 120px 0px 90px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.whole {
+  width: 88%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.part1 {
+  width: 66%;
+  height: 572px;
+  background-image: url("https://puzzlerbox.com/templatekits-free/car-repair/wp-content/uploads/sites/6/2021/04/smiling-worker-in-car-service-3U2S8XE.jpg");
+  background-position: -49px -9px;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  width: 100%;
+}
+.open {
+  background-color: transparent;
+  background-image: linear-gradient(
+    290deg,
+    #ffffff 32%,
+    rgba(255, 255, 255, 0) 0%
+  );
+  opacity: 1;
+  width: 110%;
+  height: 574px;
+  /* background-color: #000000; */
+}
+.part2 {
+  padding: 90px 80px 30px 193px;
+  width: 59%;
+  height: 199px;
+}
+
+.open2 {
+  width: 59%;
+  background-color: transparent;
+  background-image: linear-gradient(
+    290deg,
+    #ff9600 76%,
+    rgba(255, 255, 255, 0) 0%
+  );
+  /* background-color: #000000; */
+  border-style: solid;
+  border-width: 0px 1px 1px 0px;
+  border-color: #cccccc;
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  height: 427px;
+  margin-left: -362px;
+  margin-top: 108px;
+}
+.part2 h2 {
+  color: #ffffff;
+  font-size: 55px;
+  font-weight: 900;
+  line-height: 1.1em;
+  font-family: "Open Sans", Sans-serif;
+  /* padding-left: 23px; */
+  padding-bottom: 35px;
+}
+.part2 p {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.8em;
+  font-family: "Open Sans", Sans-serif;
+}
+.part2 a {
+  font-weight: 800;
+  fill: #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Open Sans", Sans-serif;
+}
+.part2 a:hover{
+  text-decoration: underline;
+}
+.ten {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-bottom: 80px;
+}
+.num1 {
+  text-align: center;
+}
+.key {
+  color: #000000;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 70px;
+  font-weight: 900;
+}
+.key1 {
+  color: #686868;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Open Sans", Sans-serif;
+}
+.eleven {
+  width: 100%;
+  text-align: center;
+  padding: 64px 0;
+}
+.index h5 {
+  color: #ff9600;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+.index h2 {
+  color: #000000;
+  font-size: 55px;
+  font-weight: 900;
+  font-family: "Open Sans", Sans-serif;
+}
+.index p {
+  color: rgba(2, 1, 1, 0.66);
+  font-family: "Open Sans", Sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.8em;
+  margin: auto;
+  width: 50%;
+}
+.xii {
+  width: 100%;
+}
+.img1 {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #E1E1E1;
+}
+.img2 {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: #E1E1E1;
+}
+.img3 {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #E1E1E1;
+}
+.pic1 {
+  background-color: #f4f6f9;
+  background-image: url("https://puzzlerbox.com/templatekits-free/car-repair/wp-content/uploads/sites/6/2021/04/happy-young-man-in-shades-driving-convertible-car-PTNPUTL.jpg");
+  background-size: cover;
+  width: 45%;
+  height: 359px;
+}
+.pic2 {
+  background-color: #f4f6f9;
+  background-image: url("https://puzzlerbox.com/templatekits-free/car-repair/wp-content/uploads/sites/6/2021/04/senior-man-smiling-while-driving-on-a-country-road-RXY3HH6.jpg");
+  background-size: cover;
+  width: 45%;
+  height: 359px;
+}
+.pic3 {
+  background-color: #f4f6f9;
+  background-image: url("https://puzzlerbox.com/templatekits-free/car-repair/wp-content/uploads/sites/6/2021/04/african-guy-touching-his-new-vehicle-in-dealership-BTUCFZF.jpg");
+  background-size: cover;
+  width: 45%;
+  height: 359px;
+}
+.data5 {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: cent;
+}
+.data5 h5 {
+  font-family: "Open Sans", Sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+.data5 h6 {
+  font-family: "Open Sans", Sans-serif;
+  font-size: 12.5px;
+  font-weight: 400;
+}
+.data5 p {
+  color: #272727;
+  font-size: 18px;
+  line-height: 1.6em;
+  width: 38%;
+  text-align: center;
+  font-family: "Open Sans", Sans-serif;
+}
+.data5 img {
+  border-radius: 55%;
+  width: 22%;
+}
+.discription {
+  width: 98%;
+  display: flex;
+  justify-content: space-around;
+}
+.photo {
+  width: 45%;
+}
+.photo img {
+  width: 100%;
+}
+.infromation {
+  width: 50%;
+  height: 176px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-content: center;
+  align-items: flex-start;
+  padding-top: 153px;
+}
+.infromation h2 {
+  color: #272727;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 32px;
+  font-weight: 900;
+}
+.infromation h6 {
+  font-size: 15px;
+  /* padding-left: 5px; */
+  font-family: "Open Sans", Sans-serif;
+  font-weight: 400;
+  padding: 7px;
+}
+.context {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 88%;
+  padding-top: 24px;
+}
+.inter div {
+  padding-top: 10px;
+}
+.free i {
+  color: #ff9600;
+}
+.Email a {
+  text-decoration: none;
+  font-family: "Open Sans", Sans-serif;
+  color: #4054b2;
+}
+.map {
+  width: 45%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  align-content: space-around;
+  padding-left: 660px;
+  margin-top: -450px;
+}
+.linebreak {
+  border-width: 0px 0px 1px 0px;
+  border-color: rgb(160 168 173 / 48%);
+}
+/* footer */
+footer {
+  background-color: #061e4c;
+}
+.end {
+  display: flex;
+  justify-content: space-around;
+  color: white;
+  font-size: 20px;
+  width: 100%;
+  padding-bottom: 127px;
+}
+.end h4 {
+  color: #ffffff;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  width: 124%;
+}
+.cnt1 {
+  width: 10%;
+  padding: 100px 60px 40px 51px;
+}
+.cnt1 p {
+  width: 170px;
+  color: rgba(255, 255, 255, 0.7607843137254902);
+  font-family: "Open Sans", Sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.7em;
+  padding: 10px 0;
+}
+.cnt2 {
+  width: 13%;
+  padding: 100px 60px 40px 0px;
+}
+
+.icon2 {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px;
+}
+.cnt3 {
+  padding: 100px 60px 40px 0px;
+}
+.cnt2 h5 {
+  color: rgba(255, 255, 255, 0.7607843137254902);
+  font-family: "Open Sans", Sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.7em;
+  padding: 5px;
+}
+.cnt2 a {
+  text-decoration: none;
+  color: #ff9600;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 15px;
+}
+.cnt2 a:hover {
+  text-decoration: underline;
+}
+.cnt3 h5 {
+  color: rgba(255, 255, 255, 0.7607843137254902);
+  font-family: "Open Sans", Sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.7em;
+  padding: 5px;
+}
+.cnt3 a {
+  text-decoration: none;
+  color: #ff9600;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 15px;
+}
+.cnt3 a:hover {
+  text-decoration: underline;
+}
+.cnt4 {
+  padding: 100px 60px 40px 0px;
+}
+.cnt5 {
+  padding: 100px 47px 40px 0px;
+}
+.cnt5 button a {
+  text-decoration: none;
+  color: #ffffff;
+}
+.cnt5 button {
+  font-family: "Open Sans", Sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #ff9600;
+  padding: 15px 10px 15px 10px;
+  width: 100%;
+  border: none;
+  border-radius: 3px;
+}
+
+.cnt4 ul {
+  list-style: none;
+  padding: 12px 0px;
+}
+.cnt4 ul li a {
+  text-decoration: none;
+  color: #ff9600;
+  font-family: "Open Sans", Sans-serif;
+  font-size: 15px;
+}
+.cnt4 ul li a:hover{
+  text-decoration:underline;
+} 
+.icon2 i {
+  font-size: 20px;
+  cursor: pointer;
+}
+.fb2 {
+  color: white;
+}
+.tw2 {
+  color: white;
+}
+.yt2 {
+  color: white;
+}
+.df {
+  border-style: solid;
+  border-width: 1px 0px 0px 0px;
+  border-color: rgba(255, 255, 255, 0.45);
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  /* padding: 30px 0px 30px 0px; */
+  margin-left: 89px;
+  margin-right: 89px;
+}
+.lineend {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin: auto;
+  width: 87%;
+}
+.lineend p {
+  font-size: 12px;
+  font-family: "Open Sans", Sans-serif;
+  color: #939393;
+  padding: 30px 0px 30px 0px;
+  width: 53%;
+}

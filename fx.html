@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>faizan butt</title>
+</head>
+<body>
+  <h2 id="text">Hello Faizi!</h2>
+  <button id="btn">Click Me</button>
+  <script>
+    const btn = document.getElementById("btn");
+    const text = document.getElementById("text");
+    btn.addEventListener("click", function() {
+      text.textContent = "Button Clicked! Event chal gaya 😎";
+      text.style.color = "green";
+    });
+  </script>
+</body>
+</html>

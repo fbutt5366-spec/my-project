@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .dropbtn {
+      background-color: #558070;
+      color: white;
+      padding: 16px;
+      font-size: 16px;
+      border: none;
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .content {
+      display: none;
+      position: absolute;
+      background-color: #a52222;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+      z-index: 1;
+    }
+    .content a {
+      color: black;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+    .content a:hover {
+      background-color: #ddd;
+    }
+
+    .dropdown:hover .content {
+      display: block;
+    }
+
+    .dropdown:hover .dropbtn {
+      background: color #2c2c2c w;
+    }
+  </style>
+  <body>
+    <div class="dropdown">
+      <button class="dropbtn">click</button>
+      <div class="content">
+        <a href="">link 1</a>
+        <a href="">link 2</a>
+        <a href="">link 3</a>
+      </div>
+    </div>
+    <script>
+      console.log("Hello-world");
+    </script>
+  </body>
+</html>

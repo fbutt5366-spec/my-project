@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+   
+    body {
+      display: flex;
+      flex-direction: column;
+      align-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+  <body>
+    <h3>Welcome to the code World</h3>
+    <p>this is a universe of code's of languages</p>
+    <input id="username" type="text" placeholder="Enter your name" />
+    <button id="click">click me</button>
+    <script>
+      const button = document.getElementById("click");
+      const username = document.getElementById("username");
+      button.addEventListener("click", () => {
+        const value = username.value;
+        sessionStorage.setItem("name", value);
+      });
+      const button1 = document.getElementById("click");
+      const username1 = document.getElementById("username");
+      button.addEventListener("click", () => {
+        const value = username.value;
+        localStorage.setItem("name", value);
+      });
+    </script>
+
+    <!-- <script>
+      document.addEventListener("contextmenu", function (event) {
+        event.preventDefault();
+      });
+    </script>
+    <script>
+        document.onkeydown= function(e){
+            // console.log(e.keyCode);
+            if(e.ctrlKey && e.keyCode ==85){
+                return false;
+            }
+            if(e.ctrlKey && e.shiftKey && e.keyCode==73){
+              return false;
+            }
+        }
+
+    </script> -->
+  </body>
+</html>
